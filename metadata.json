@@ -1,0 +1,6 @@
+{
+  "name": "Sapna AI",
+  "description": "A warm, calm female voice assistant for natural Hindi/Hinglish and multilingual conversation with ongoing screen-share awareness.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
